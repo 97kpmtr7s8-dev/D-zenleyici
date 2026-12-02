@@ -5,6 +5,9 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
+  return {
+    base: '/D-zenleyici/',
+    plugins: [ default defineConfig(() => {
   return {base: '/D-zenleyici/',
     plugins: [
       react(),
