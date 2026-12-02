@@ -1,0 +1,6 @@
+{
+  "name": "DiskDüzen",
+  "description": "Sabit disk, İndirilenler, Masaüstü ve harici belleklerinizi tarayan, birebir aynı dosyaları SHA-256 ile eşleştirip bildiren, klasörleri otomatik düzenleyen ve gereksiz kopyaları güvenle silmenizi sağlayan yerel depolama yöneticisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
